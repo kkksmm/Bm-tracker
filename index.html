@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BM Monthly Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- ===== MAIN PAGE ===== -->
+  <div id="mainPage">
+    <h2>📊 BM Monthly Tracker</h2>
+
+    <div class="controls">
+      <select id="month"></select>
+      <select id="year"></select>
+      <button id="saveMonth">💾 Save</button>
+      <button id="historyBtn">📜 History</button>
+      <button class="reset" id="resetAll">🗑 Reset Month</button>
+      <button class="reset" id="deleteHistory">❌ Delete History</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Day</th>
+          <th>Completed</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+
+    <div id="historyBox"></div>
+  </div>
+
+  <!-- ===== HISTORY PAGE ===== -->
+  <div id="historyPage">
+    <h2 id="historyTitle"></h2>
+
+    <div class="controls">
+      <button class="back" id="backBtn">⬅ Back</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Day</th>
+          <th>Completed</th>
+        </tr>
+      </thead>
+      <tbody id="historyBody"></tbody>
+    </table>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
